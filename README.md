@@ -4,6 +4,8 @@ A KDE Plasma 6 desktop widget that plays an animated GIF or WebP image.
 
 The built-in Media Frame widget shows only the first frame of a GIF ([bug 488075](https://bugs.kde.org/show_bug.cgi?id=488075)). This widget plays the whole animation.
 
+![The widget playing GIFs on the desktop](docs/demonstration.gif)
+
 ## Features
 
 - GIF and WebP support; pick a file from a dialog or type its path
