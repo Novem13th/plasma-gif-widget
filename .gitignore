@@ -1,0 +1,11 @@
+# Packaged builds for the KDE Store
+*.plasmoid
+*.zip
+
+# Editors and OS files
+*~
+*.swp
+.vscode/
+.idea/
+.directory
+.DS_Store

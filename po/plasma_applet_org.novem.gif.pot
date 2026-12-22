@@ -1,0 +1,100 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the plasma-gif-widget package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-gif-widget\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 14:38+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/ui/configGeneral.qml:35
+msgid "Choose an animation"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:37
+msgid "Animations (*.gif *.webp)"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:37
+msgid "All files (*)"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:43
+msgid "File:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:50
+msgid "/path/to/file.gif"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:54
+msgid "Browse…"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:65
+msgid "Scaling:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:68
+msgid "Fit (PreserveAspectFit)"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:69
+msgid "Fill and crop (PreserveAspectCrop)"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:70
+msgid "Stretch"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:77
+msgid "Speed:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:90
+msgid "%1×"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:95
+msgid "Opacity:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:105
+msgid "%1%"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:111
+msgid "Background:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml:112
+msgid "Show widget background"
+msgstr ""
+
+#: contents/ui/main.qml:82
+msgid ""
+"Could not load:\n"
+"%1"
+msgstr ""
+
+#: contents/ui/main.qml:83
+msgid "Choose a GIF in the settings"
+msgstr ""
+
+#: contents/ui/main.qml:89
+msgid "Configure…"
+msgstr ""
+
+#: contents/config/config.qml:6
+msgid "General"
+msgstr ""

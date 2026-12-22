@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "novem"
+            }
+        ],
+        "Category": "Graphics",
+        "Description": "Shows an animated GIF/WebP on the desktop",
+        "Description[ru]": "Показывает анимированный GIF/WebP на рабочем столе",
+        "Icon": "image-gif",
+        "Id": "org.novem.gif",
+        "License": "GPL-2.0+",
+        "Name": "GIF",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
